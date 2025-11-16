@@ -1,3 +1,0 @@
-C:/VS_Projects/task_16112025/build/CMakeFiles/HelloWorld.dir
-C:/VS_Projects/task_16112025/build/CMakeFiles/ALL_BUILD.dir
-C:/VS_Projects/task_16112025/build/CMakeFiles/ZERO_CHECK.dir
